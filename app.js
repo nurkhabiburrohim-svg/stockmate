@@ -1,0 +1,1 @@
+document.getElementById('app').innerHTML='<div class="card"><h2>StockMate Starter</h2><p>Project siap dikembangkan.</p></div>';
